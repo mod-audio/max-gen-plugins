@@ -1,0 +1,38 @@
+--- a/tools/media/record.mjs	2026-11-20 14:45:45
++++ b/tools/media/record.mjs	2026-12-02 21:25:08
+@@ -56,6 +56,8 @@
+   await page.eval(FINGER);
+ 
+   // Capture frames in the background for as long as the script runs; each one lasts until the next one is taken
++  // (local patch for COZMIC) set the starting state before the first frame is captured
++  if (spec.prepare) await spec.prepare({ eval: (expression) => page.eval(expression), sleep });
+   const frames = [];
+   let recording = true;
+   const clip = spec.clip ? await page.eval(spec.clip) : null;
+--- a/tools/modgui-preview/serve.py	2026-11-20 14:45:45
++++ b/tools/modgui-preview/serve.py	2026-12-02 21:21:57
+@@ -85,6 +85,13 @@
+             parts = [part for part in path.split("/") if part and part not in (".", "..")]
+             root = HERE
+ 
++            # (local patch for COZMIC) MOD UI serves /resources/<file> from the plugin's modgui first, then its own
++            if parts and parts[0] == "resources":
++                for name in bundles():
++                    candidate = RESOURCES / f"{name}.lv2" / "modgui" / posixpath.join(*parts[1:])
++                    if candidate.exists():
++                        return str(candidate)
++                return str(mod_ui.joinpath(*parts))
+             if parts and parts[0] == "modui":
+                 root, parts = mod_ui, parts[1:]
+             elif len(parts) > 1 and parts[0] == "plugin" and parts[1] in bundles():
+--- a/tools/modgui-preview/frame.html	2026-11-20 14:45:45
++++ b/tools/modgui-preview/frame.html	2026-12-02 21:22:17
+@@ -66,6 +66,8 @@
+ 
+   const effect = { name: model.title, label: model.label, brand: model.brand, color: model.color, ports: model.ports, parameters: model.parameters };
+   const templateData = { effect, brand: model.brand, label: model.label, color: model.color, ns: '', cns: '_x' };
++  // (local patch for COZMIC) MOD UI's {{#controls}}: the ports of modgui:port, in order (here given as ?controls=a,b,c)
++  if (q.get('controls')) templateData.controls = q.get('controls').split(',').map((s) => model.ports.control.input.find((p) => p.symbol === s));
+   $('<style>').text(Mustache.render(css, templateData)).appendTo('head');
+ 
+   // Values of the ports and of the parameters (the state): defaults, then the factory preset
