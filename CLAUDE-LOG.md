@@ -77,3 +77,13 @@ Contributor log for this repo (see `mod-publishing-ops/CLAUDE.md`, "Contributor 
   DSP ~19–20% on the board, bypass ×4, 0 xruns. Settings panel not checked by eye yet. Duo X and Duo not re-tested
   (same TTL on every platform).
 - Not merged, not published. After the merge, the builder pin moves again (from `f005a97`).
+
+## 2026-12-02 — João (Claude Code, MacBook): COZMIC online-manual test, local only
+
+- Test of the online-manual system (João and Gianfranco, 2026-12-02: manual in the mod-audio fork, one per plugin
+  version, no copy in the bundle). Local branch `joao/cozmic-online-manual`, not pushed, nothing published.
+- Draft manual: `docs/zwabo-cozmic/manual.md` + `manual.json`, built with Paulo Moura Silva's builder (SrMouraSilva/plugins-lv2
+  `tools/manual/` at 212147e, run unchanged from outside the repo) to `docs/zwabo-cozmic/0.0/manual.html` (194 KB).
+- Sources: zwabo's README (this repo and zwaba/COZMICS), `custom-ttl/zwabo-cozmic/*.ttl`, the two factory presets,
+  forum t/10801. Gaps are marked "To fill" in the manual.
+- Bundle unchanged: no `modgui:documentation`, COZMIC stays beta (`"stable": false`); main store waits for the test.
