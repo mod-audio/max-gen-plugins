@@ -3,15 +3,32 @@
   "eyebrow": "zwabo · Plugin manual",
   "tagline": "Four asynchronous delay lines.",
   "subtitle": "Ambient delay for MOD Dwarf, MOD Duo X and MOD Duo",
-  "badges": ["4 delay lines", "Stereo", "2 presets"],
+  "badges": [
+    "4 delay lines",
+    "Stereo",
+    "2 presets"
+  ],
   "edition": "User manual · December 2026 edition · DRAFT",
-  "version": "v0.0",
+  "version": "V.2",
   "hero": "../../custom-ttl/zwabo-cozmic/modgui/screenshot-cozmic.png",
-  "brand": "#4a1d8f", "brand2": "#1d0b45",
-  "accent": "#5b2bb8", "accentDark": "#c9b3ff",
-  "colors": ["#f2e63a", "#bb7cd2", "#66ffff", "#ff6667"],
+  "brand": "#4a1d8f",
+  "brand2": "#1d0b45",
+  "accent": "#5b2bb8",
+  "accentDark": "#c9b3ff",
+  "colors": [
+    "#f2e63a",
+    "#bb7cd2",
+    "#66ffff",
+    "#ff6667"
+  ],
   "links": [
-    {"label": "Forum thread", "url": "https://forum.mod.audio/t/cozmic-asynchronous-delay-lines/10801"},
-    {"label": "zwabo's repository", "url": "https://github.com/zwaba/COZMICS"}
+    {
+      "label": "Forum thread",
+      "url": "https://forum.mod.audio/t/cozmic-asynchronous-delay-lines/10801"
+    },
+    {
+      "label": "zwabo's repository",
+      "url": "https://github.com/zwaba/COZMICS"
+    }
   ]
 }

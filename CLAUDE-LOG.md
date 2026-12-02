@@ -87,3 +87,17 @@ Contributor log for this repo (see `mod-publishing-ops/CLAUDE.md`, "Contributor 
 - Sources: zwabo's README (this repo and zwaba/COZMICS), `custom-ttl/zwabo-cozmic/*.ttl`, the two factory presets,
   forum t/10801. Gaps are marked "To fill" in the manual.
 - Bundle unchanged: no `modgui:documentation`, COZMIC stays beta (`"stable": false`); main store waits for the test.
+
+## 2026-12-02 (later) — João (Claude Code, MacBook): COZMIC manual for zwabo's V.2, Quick Start animation (local)
+
+- zwabo's V.2 (zwaba/COZMICS 585ae92, 2024-10-14) forked: `mod-audio/COZMICS` (fork of zwaba/COZMICS; 585ae92 is on
+  its `main`, compare: identical). The repository holds only a built `COZMIC_dsp.so` (ELF aarch64) and TTLs, **no gen~
+  source**: MOD's build cannot move to V.2 until zwabo provides the gen~ export. Build unchanged (still the pre-V.2 code).
+- V.2 against MOD's build: FadeOut port removed (Reset fades over Time), presets set Mix 1, URI in zwabo's TTL is
+  `urn:maxgen:COZMIC` (ours `urn:maxgen:zwabo:cozmic`), zwabo's licence GPL-3.0 (our TTL says ISC).
+- Manual text updated to V.2 (`docs/zwabo-cozmic/manual.md`); built to `docs/zwabo-cozmic/V.2/manual.html` (folder
+  name until the plugin version is set). The 0.0 manual stays as it was.
+- Quick Start animation `docs/zwabo-cozmic/images/zwabo-cozmic-quickstart.webp` + `.gif` (179 KB / 294 KB), made with
+  Paulo Moura Silva's tools/media + tools/modgui-preview (212147e), run from outside the repo with three local patches:
+  serve `/resources/` from the plugin's modgui, fill `{{#controls}}` from `?controls=`, and turn MOD UI's film-strip
+  knobs with the math of mod-ui's film widget; plus a `prepare` step so the loop starts in the same state it ends.
