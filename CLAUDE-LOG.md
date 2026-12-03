@@ -87,3 +87,5 @@ Contributor log for this repo (see `mod-publishing-ops/CLAUDE.md`, "Contributor 
   DSP ~12% on the empty board, ~19% with COZMIC. GUI OK. Duo X and Duo not tested. Not listened to yet.
 - Local branch `joao/cozmic-random-speed`: not pushed, not published. Version number still 0.0. Publishing waits for
   Gianfranco's answer on the licence of the generated code (mod-plugin-ops notes, 2026-12-03).
+- Later the same day, Duo X (v1.14.0.3370) and Duo (v1.14.0.3364), same test: 0 xruns, 5 presets load, GUI OK. DSP: Duo X
+  ~7% → ~9%, Duo ~12% → ~23%. The Duo build skips the TTL generator (32-bit, can't run on this Mac): all TTL is in `custom-ttl`.
