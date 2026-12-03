@@ -2,7 +2,7 @@
 
 **Four asynchronous delay lines.** An ambient tool by zwabo, built with Max gen~, inspired by the Soma Labs Cosmos.
 
-For the version with random speed (version number to set) · December 2026 edition · DRAFT
+For COZMIC 1.0 · December 2026 edition · DRAFT
 
 > [!WARNING] Draft for review
 > Written from zwabo's own manual (COZMIC.pdf, December 2026), the source code and presets sent with it, and the forum
@@ -131,7 +131,7 @@ About 7% on the MOD Dwarf, 2% on the MOD Duo X and 11% on the MOD Duo, measured 
 
 | Field | Value |
 | ----- | ----- |
-| Plugin version | To set |
+| Plugin version | 1.0 |
 | Type | Delay |
 | Audio | Stereo in, stereo out |
 | Platforms | MOD Dwarf, MOD Duo X, MOD Duo |

@@ -108,3 +108,4 @@ Contributor log for this repo (see `mod-publishing-ops/CLAUDE.md`, "Contributor 
   `mod-audio/COZMICS`, branch `joao/random-speed-source` (`007d1e2`).
 - `docs/zwabo-cozmic/manual.md` now describes that version; page built to `docs/zwabo-cozmic/next/` (was `V.2/`; the
   folder takes the plugin's version number once set). Still a draft, still local.
+- Later: version set to 1.0 (João); the page is now `docs/zwabo-cozmic/1.0/manual.html`.
