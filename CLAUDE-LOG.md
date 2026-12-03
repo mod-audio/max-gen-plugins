@@ -101,3 +101,10 @@ Contributor log for this repo (see `mod-publishing-ops/CLAUDE.md`, "Contributor 
   Paulo Moura Silva's tools/media + tools/modgui-preview (212147e), run from outside the repo with three local patches:
   serve `/resources/` from the plugin's modgui, fill `{{#controls}}` from `?controls=`, and turn MOD UI's film-strip
   knobs with the math of mod-ui's film widget; plus a `prepare` step so the loop starts in the same state it ends.
+
+## 2026-12-03 — João (joao@mod.audio), MacBook — COZMIC manual rewritten from zwabo's PDF (local)
+
+- zwabo sent a newer version than V.2 (random speed, no Disto), with source, presets and COZMIC.pdf. They are on
+  `mod-audio/COZMICS`, branch `joao/random-speed-source` (`007d1e2`).
+- `docs/zwabo-cozmic/manual.md` now describes that version; page built to `docs/zwabo-cozmic/next/` (was `V.2/`; the
+  folder takes the plugin's version number once set). Still a draft, still local.
