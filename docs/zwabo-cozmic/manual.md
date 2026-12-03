@@ -125,7 +125,7 @@ This version no longer has them. Reset now fades over the Time setting.
 
 ### How much DSP does it use?
 
-About 7% on the MOD Dwarf, measured on a test build at 128 frames. The MOD Duo X and MOD Duo are not tested yet.
+About 7% on the MOD Dwarf, 2% on the MOD Duo X and 11% on the MOD Duo, measured on a test build.
 
 ## 8. Specifications
 
