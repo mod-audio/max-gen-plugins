@@ -1,0 +1,39 @@
+@prefix lv2:  <http://lv2plug.in/ns/lv2core#> .
+@prefix pset: <http://lv2plug.in/ns/ext/presets#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<urn:maxgen:zwabo:cozmic>
+    a lv2:Plugin ;
+    lv2:binary <zwabo-cozmic_dsp.so> ;
+    rdfs:seeAlso <zwabo-cozmic_dsp.ttl> ,
+                 <modgui.ttl> .
+
+<urn:maxgen:zwabo:cozmic#preset001>
+    a pset:Preset ;
+    lv2:appliesTo <urn:maxgen:zwabo:cozmic> ;
+    rdfs:label "SIMPLE 2500 ms" ;
+    rdfs:seeAlso <presets.ttl> .
+
+<urn:maxgen:zwabo:cozmic#preset002>
+    a pset:Preset ;
+    lv2:appliesTo <urn:maxgen:zwabo:cozmic> ;
+    rdfs:label "DOUBLE 4000 ms" ;
+    rdfs:seeAlso <presets.ttl> .
+
+<urn:maxgen:zwabo:cozmic#preset003>
+    a pset:Preset ;
+    lv2:appliesTo <urn:maxgen:zwabo:cozmic> ;
+    rdfs:label "FdBk 0.31 reverse" ;
+    rdfs:seeAlso <presets.ttl> .
+
+<urn:maxgen:zwabo:cozmic#preset004>
+    a pset:Preset ;
+    lv2:appliesTo <urn:maxgen:zwabo:cozmic> ;
+    rdfs:label "Random 1 rev" ;
+    rdfs:seeAlso <presets.ttl> .
+
+<urn:maxgen:zwabo:cozmic#preset005>
+    a pset:Preset ;
+    lv2:appliesTo <urn:maxgen:zwabo:cozmic> ;
+    rdfs:label "2600 dbl max rev" ;
+    rdfs:seeAlso <presets.ttl> .

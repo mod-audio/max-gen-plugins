@@ -77,3 +77,13 @@ Contributor log for this repo (see `mod-publishing-ops/CLAUDE.md`, "Contributor 
   DSP ~19–20% on the board, bypass ×4, 0 xruns. Settings panel not checked by eye yet. Duo X and Duo not re-tested
   (same TTL on every platform).
 - Not merged, not published. After the merge, the builder pin moves again (from `f005a97`).
+
+## 2026-12-03 — João (joao@mod.audio), MacBook — COZMIC: zwabo's new version, built and tested on the Dwarf (local)
+
+- New gen~ source from zwabo (`mod-audio/COZMICS` `007d1e2`): adds RandSpdOn and RandSpeed, removes Disto and FadeOut.
+- TTL updated to match. Five factory presets (`presets.ttl` + `manifest.ttl`, as MIRRORZz): zwabo's, pointed at
+  `urn:maxgen:zwabo:cozmic`; SIMPLE and DOUBLE without Disto and with random speed off.
+- Dwarf (v1.14.0.3373, 128 frames), local build: 0 xruns (6 adds/removes, 5 presets, control sweep, worst case, bypass);
+  DSP ~12% on the empty board, ~19% with COZMIC. GUI OK. Duo X and Duo not tested. Not listened to yet.
+- Local branch `joao/cozmic-random-speed`: not pushed, not published. Version number still 0.0. Publishing waits for
+  Gianfranco's answer on the licence of the generated code (mod-plugin-ops notes, 2026-12-03).

@@ -64,24 +64,6 @@
     lv2:port [
         a lv2:InputPort, lv2:ControlPort ;
         lv2:index 4 ;
-        lv2:name "Disto" ;
-        lv2:symbol "Disto" ;
-        lv2:default 0 ;
-        lv2:minimum 0 ;
-        lv2:maximum 2 ;
-    ] ,
-    [
-        a lv2:InputPort, lv2:ControlPort ;
-        lv2:index 5 ;
-        lv2:name "FadeOut" ;
-        lv2:symbol "FadeOut" ;
-        lv2:default 1000 ;
-        lv2:minimum 0 ;
-        lv2:maximum 10000 ;
-    ] ,
-    [
-        a lv2:InputPort, lv2:ControlPort ;
-        lv2:index 6 ;
         lv2:name "Filter" ;
         lv2:symbol "Filter" ;
         lv2:default 0 ;
@@ -90,7 +72,7 @@
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
-        lv2:index 7 ;
+        lv2:index 5 ;
         lv2:name "Filter_On" ;
         lv2:symbol "Filter_On" ;
         lv2:default 0 ;
@@ -100,13 +82,32 @@
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
-        lv2:index 8 ;
+        lv2:index 6 ;
         lv2:name "REC" ;
         lv2:symbol "REC" ;
         lv2:default 0 ;
         lv2:minimum 0 ;
         lv2:maximum 1 ;
         lv2:portProperty lv2:toggled;
+    ] ,
+    [
+        a lv2:InputPort, lv2:ControlPort ;
+        lv2:index 7 ;
+        lv2:name "RandSpdOn" ;
+        lv2:symbol "RandSpdOn" ;
+        lv2:default 0 ;
+        lv2:minimum 0 ;
+        lv2:maximum 1 ;
+        lv2:portProperty lv2:toggled ;
+    ] ,
+    [
+        a lv2:InputPort, lv2:ControlPort ;
+        lv2:index 8 ;
+        lv2:name "RandSpeed" ;
+        lv2:symbol "RandSpeed" ;
+        lv2:default 0.7 ;
+        lv2:minimum 0.01 ;
+        lv2:maximum 3 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -230,6 +231,15 @@
         lv2:default 2500 ;
         lv2:minimum 100 ;
         lv2:maximum 10000 ;
+    ] ,
+    [
+        a lv2:OutputPort, lv2:ControlPort ;
+        lv2:index 21 ;
+        lv2:name "urn" ;
+        lv2:symbol "urn" ;
+        lv2:default 0 ;
+        lv2:minimum 0 ;
+        lv2:maximum 1 ;
     ] ;
 
     rdfs:comment """
