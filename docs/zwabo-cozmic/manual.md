@@ -5,9 +5,9 @@
 For COZMIC 1.0 · December 2026 edition · DRAFT
 
 > [!WARNING] Draft for review
-> Written from zwabo's own manual (COZMIC.pdf, December 2026), the source code and presets sent with it, and the forum
-> thread. **From the code** marks what was read in the source and not yet checked by ear. Boxes marked **To fill** need
-> João's (or zwabo's) words.
+> Written from zwabo's own manual (COZMIC.pdf, sent 5 December 2026), the source code and presets he sent, his answers to
+> João, and the forum thread. **From the code** marks what was read in the source and not yet checked by ear. The box
+> marked **To check** needs a test on a unit.
 
 ## 1. What COZMIC does
 
@@ -19,9 +19,10 @@ forever.
 * The lines can play **in reverse** and feed each other (**Crossfeed**).
 * A **filter** shapes the result: low-pass one way, high-pass the other.
 
-> [!WARNING] To fill
-> What COZMIC sounds like and what it is good for, in two or three sentences, for someone who has never used the
-> Cosmos. A demo video if there is one (the forum thread has none).
+zwabo made it as an ambient tool: the four delay lines are connected to each other, so what you record keeps changing
+into continuously evolving, meditative soundscapes.
+
+**Watch it:** [zwabo's COZMIC demo](https://youtu.be/x5tp8ZUNfwM) on YouTube.
 
 ## 2. Quick start
 
@@ -68,7 +69,7 @@ the plugin's settings and can be assigned to the device's actuators.
 | ----- | ----- | ----- |
 | REC | on/off (off) | Records the inputs into the delay lines. |
 | Reset | momentary (off) | Fades out and clears the delay lines. The fade lasts as long as the Time setting. |
-| Reverse | on/off (off) | Plays delay lines 1 and 2 in reverse. |
+| Reverse | on/off (off) | Plays the delay lines in reverse: all four of them. |
 | RandSpdOn | on/off (off) | Random speed: takes over from the Speed selector and changes the speed at random. |
 | RandSpeed | 0.01 to 3 (0.7) | How quickly the random speed changes. |
 | Filter_On | on/off (off) | Turns the filter on. |
@@ -80,10 +81,8 @@ the plugin's settings and can be assigned to the device's actuators.
 > * **Reverse** only acts while REC is off.
 > * The filter acts on what you hear, not on what is kept in the loop.
 
-One point is still open:
-
-> [!WARNING] To check by ear
-> **Reverse:** zwabo's manual says delay lines 1 and 2. In the code it reaches all four lines.
+**Reverse reaches all four delay lines.** zwabo: it matters less than it sounds, because the delay lines feed each other,
+so what is reversed once is reversed again on the next pass.
 
 ## 5. Presets
 
@@ -91,14 +90,19 @@ One point is still open:
 | ----- | ----- | ----- | ----- | ----- | ----- |
 | SIMPLE 2500 ms | 2500 ms | 1 | 0 | 1 | |
 | DOUBLE 4000 ms | 4000 ms | 1 | 1 | 1 | |
-| FdBk 0.31 reverse | 5313 ms | 0.31 | 0.49 | 0.5 | Reverse, Filter_On, Crossfeed 0.05 |
-| Random 1 rev | 4906 ms | 0.49 | 0.57 | 0.5 | Reverse, random speed |
 | 2600 dbl max rev | 2630 ms | 0.49 | 1 | 0.5 | Reverse |
+| Random 1 rev | 4906 ms | 0.49 | 0.57 | 0.5 | Reverse, random speed |
+| FeedBack 0.31 | 5313 ms | 0.31 | 0.49 | 1 | Crossfeed 0.05 |
+| FdBk 0.31 reverse | 5313 ms | 0.31 | 0.49 | 1 | Crossfeed 0.05, Reverse |
+| FdBk filt 0.31 reverse | 5313 ms | 0.31 | 0.49 | 1 | Crossfeed 0.05, Reverse, filter at −96 (low-pass) |
+
+* **SIMPLE 2500 ms** and **DOUBLE 4000 ms** are the two steps of the Quick Start: delay lines 1 and 2 alone, then all four.
+* **2600 dbl max rev:** delay lines 3 and 4 at full volume (Double at maximum) and Reverse on.
+* **Random 1 rev:** random speed and Reverse on.
+* **The three 0.31 presets** keep Feedback at 0.31, so you can play with REC always on: the sound fades instead of
+  piling up. Then the same with Reverse, then with Reverse and the low-pass filter.
 
 All of them load with REC off: turn REC on to record.
-
-> [!WARNING] To fill
-> One sentence per preset on how it sounds.
 
 ## 6. Tips
 
@@ -121,7 +125,12 @@ REC is off: the loop is then infinite, whatever the knob says. Feedback acts whi
 
 ### Where did Disto and FadeOut go?
 
-This version no longer has them. Reset now fades over the Time setting.
+This version no longer has them. Reset now fades over the Time setting. zwabo also dropped the Disto preset: he wasn't
+satisfied with it.
+
+### Can I leave REC on all the time?
+
+Yes, with Feedback below 1, so the sound fades instead of piling up. The three 0.31 presets are made for that.
 
 ### How much DSP does it use?
 

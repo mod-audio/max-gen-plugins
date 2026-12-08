@@ -6,7 +6,7 @@
   "badges": [
     "4 delay lines",
     "Stereo",
-    "5 presets"
+    "7 presets"
   ],
   "edition": "User manual · December 2026 edition · DRAFT",
   "version": "1.0",
@@ -25,6 +25,10 @@
     {
       "label": "Forum thread",
       "url": "https://forum.mod.audio/t/cozmic-asynchronous-delay-lines/10801"
+    },
+    {
+      "label": "Demo video",
+      "url": "https://youtu.be/x5tp8ZUNfwM"
     },
     {
       "label": "zwabo's repository",
