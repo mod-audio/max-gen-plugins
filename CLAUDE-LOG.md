@@ -90,3 +90,15 @@ Contributor log for this repo (see `mod-publishing-ops/CLAUDE.md`, "Contributor 
 - Later the same day, Duo X (v1.14.0.3370) and Duo (v1.14.0.3364), same test: 0 xruns, 5 presets load, GUI OK. DSP: Duo X
   ~7% → ~9%, Duo ~12% → ~23%. The Duo build skips the TTL generator (32-bit, can't run on this Mac): all TTL is in `custom-ttl`.
 - Version set to 1.0 (João): `lv2:minorVersion 1`, `microVersion 0`. The store beta is 0.0. The builds on the units still say 0.0.
+
+## 2026-12-08 — João (joao@mod.audio), MacBook — COZMIC: zwabo's new presets (7 in all)
+
+- zwabo sent João (forum DM, zip of 2026-12-05) a new PDF manual and two preset files. His PDF lists five presets: 2600 dbl
+  max rev, Random 1, FeedBack 0.31, FeedBack 0.31 reverse, FdBk filt 0.31. He dropped a Disto preset (not satisfying).
+- João's calls: keep SIMPLE 2500 ms and DOUBLE 4000 ms (the manual's Quick Start uses them) and add zwabo's; "FdBk 0.31
+  reverse" takes zwabo's new values (Mix 0.5 → 1, Filter_On on → off).
+- Two presets fixed on our side (João's go-ahead; my inference from zwabo's PDF, to confirm with him):
+  - `preset006` "FeedBack 0.31": no file sent. Copy of his "FdBk 0.31 reverse" with Reverse off.
+  - `preset007` "FdBk filt 0.31 reverse": his file, but Filter_On set on (his file had it off with Filter −95.7; the PDF
+    says "with Filter On").
+- All 7 parse and stay in their port ranges. Not built or tested on a unit yet.

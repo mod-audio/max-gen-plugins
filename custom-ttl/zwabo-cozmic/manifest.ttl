@@ -37,3 +37,15 @@
     lv2:appliesTo <urn:maxgen:zwabo:cozmic> ;
     rdfs:label "2600 dbl max rev" ;
     rdfs:seeAlso <presets.ttl> .
+
+<urn:maxgen:zwabo:cozmic#preset006>
+    a pset:Preset ;
+    lv2:appliesTo <urn:maxgen:zwabo:cozmic> ;
+    rdfs:label "FeedBack 0.31" ;
+    rdfs:seeAlso <presets.ttl> .
+
+<urn:maxgen:zwabo:cozmic#preset007>
+    a pset:Preset ;
+    lv2:appliesTo <urn:maxgen:zwabo:cozmic> ;
+    rdfs:label "FdBk filt 0.31 reverse" ;
+    rdfs:seeAlso <presets.ttl> .

@@ -119,7 +119,7 @@
     ] ,
     [
         lv2:symbol "Filter_On" ;
-        pset:value 1.0 ;
+        pset:value 0.0 ;
     ] ,
     [
         lv2:symbol "REC" ;
@@ -147,7 +147,7 @@
     ] ,
     [
         lv2:symbol "mix" ;
-        pset:value 0.5 ;
+        pset:value 1.0 ;
     ] ,
     [
         lv2:symbol "reset" ;
@@ -274,4 +274,114 @@
     [
         lv2:symbol "time" ;
         pset:value 2630.24560547 ;
+    ] .
+
+<urn:maxgen:zwabo:cozmic#preset006>
+    lv2:port
+    [
+        lv2:symbol "Filter" ;
+        pset:value 0.0 ;
+    ] ,
+    [
+        lv2:symbol "Filter_On" ;
+        pset:value 0.0 ;
+    ] ,
+    [
+        lv2:symbol "REC" ;
+        pset:value 0.0 ;
+    ] ,
+    [
+        lv2:symbol "RandSpdOn" ;
+        pset:value 0.0 ;
+    ] ,
+    [
+        lv2:symbol "RandSpeed" ;
+        pset:value 0.69999999 ;
+    ] ,
+    [
+        lv2:symbol "crossfeed" ;
+        pset:value 0.0483 ;
+    ] ,
+    [
+        lv2:symbol "double" ;
+        pset:value 0.488967 ;
+    ] ,
+    [
+        lv2:symbol "feedback" ;
+        pset:value 0.31486699 ;
+    ] ,
+    [
+        lv2:symbol "mix" ;
+        pset:value 1.0 ;
+    ] ,
+    [
+        lv2:symbol "reset" ;
+        pset:value 0.0 ;
+    ] ,
+    [
+        lv2:symbol "reverse" ;
+        pset:value 0.0 ;
+    ] ,
+    [
+        lv2:symbol "speed" ;
+        pset:value 1.0 ;
+    ] ,
+    [
+        lv2:symbol "time" ;
+        pset:value 5312.57373047 ;
+    ] .
+
+<urn:maxgen:zwabo:cozmic#preset007>
+    lv2:port
+    [
+        lv2:symbol "Filter" ;
+        pset:value -95.68325806 ;
+    ] ,
+    [
+        lv2:symbol "Filter_On" ;
+        pset:value 1.0 ;
+    ] ,
+    [
+        lv2:symbol "REC" ;
+        pset:value 0.0 ;
+    ] ,
+    [
+        lv2:symbol "RandSpdOn" ;
+        pset:value 0.0 ;
+    ] ,
+    [
+        lv2:symbol "RandSpeed" ;
+        pset:value 0.69999999 ;
+    ] ,
+    [
+        lv2:symbol "crossfeed" ;
+        pset:value 0.0483 ;
+    ] ,
+    [
+        lv2:symbol "double" ;
+        pset:value 0.488967 ;
+    ] ,
+    [
+        lv2:symbol "feedback" ;
+        pset:value 0.31486699 ;
+    ] ,
+    [
+        lv2:symbol "mix" ;
+        pset:value 1.0 ;
+    ] ,
+    [
+        lv2:symbol "reset" ;
+        pset:value 0.0 ;
+    ] ,
+    [
+        lv2:symbol "reverse" ;
+        pset:value 1.0 ;
+    ] ,
+    [
+        lv2:symbol "speed" ;
+        pset:value 1.0 ;
+    ] ,
+    [
+        lv2:symbol "time" ;
+        pset:value 5312.57373047 ;
     ] .
