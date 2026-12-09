@@ -121,3 +121,4 @@ Contributor log for this repo (see `mod-publishing-ops/CLAUDE.md`, "Contributor 
 - Page rebuilt: `docs/zwabo-cozmic/1.0/manual.html`.
 - Later: settings screenshot retaken with the port groups (build `a277c3f` on `joao/cozmic-random-speed`), groups named
   in the text.
+- Later: DSP answer corrected to the 1.0 build measured on 2026-12-09 (Duo X about 4%, Duo about 12%).

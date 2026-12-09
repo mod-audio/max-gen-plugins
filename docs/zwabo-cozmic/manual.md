@@ -144,7 +144,7 @@ Yes, with Feedback below 1, so the sound fades instead of piling up. The three 0
 
 ### How much DSP does it use?
 
-About 7% on the MOD Dwarf, 2% on the MOD Duo X and 11% on the MOD Duo, measured on a test build.
+About 7% on the MOD Dwarf, 4% on the MOD Duo X and 12% on the MOD Duo, measured on the 1.0 test build.
 
 ## 8. Specifications
 
