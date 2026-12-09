@@ -137,3 +137,8 @@ Contributor log for this repo (see `mod-publishing-ops/CLAUDE.md`, "Contributor 
 - `doap:license <http://spdx.org/licenses/GPL-3.0-only.html>` (was ISC). "Only", not "or later": the gen~ header says
   "GPL Version 3" with no "or later" (Claude's reading).
 - Not rebuilt or retested: metadata only.
+
+## 2026-12-09 — João (joao@mod.audio), MacBook — COZMIC: GPL-3.0-or-later
+
+- João: "it can be or later". `doap:license <http://spdx.org/licenses/GPL-3.0-or-later.html>` (was GPL-3.0-only from
+  `7f429a0`). Metadata only, not rebuilt.
