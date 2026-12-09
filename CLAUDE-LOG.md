@@ -164,3 +164,8 @@ Contributor log for this repo (see `mod-publishing-ops/CLAUDE.md`, "Contributor 
   "From the code" box is now a plain "Good to know" note (its three points were checked in João's sound check). Page
   rebuilt; a search of the page for draft / to check / from the code / not yet checked finds nothing.
 - `docs/zwabo-cozmic/0.0/manual.html` (the first test draft, `924915c`) still has its markers: left for João to decide.
+
+## 2026-12-09 — João (joao@mod.audio), MacBook — COZMIC manual: old test draft deleted
+
+- João: delete `docs/zwabo-cozmic/0.0/manual.html` (first test draft, `924915c`, still with draft markers). The 1.0
+  manual replaces it.
