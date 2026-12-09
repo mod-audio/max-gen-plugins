@@ -256,7 +256,7 @@
     ] ;
 
     rdfs:comment """
-Ambiant tool with 4 asynchronous delay lines , a crossfeed between the lines and more features
+Ambient tool with 4 asynchronous delay lines, a crossfeed between the lines and more features
 """ ;
 
     mod:brand "zwabo" ;

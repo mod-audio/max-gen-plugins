@@ -142,3 +142,9 @@ Contributor log for this repo (see `mod-publishing-ops/CLAUDE.md`, "Contributor 
 
 - João: "it can be or later". `doap:license <http://spdx.org/licenses/GPL-3.0-or-later.html>` (was GPL-3.0-only from
   `7f429a0`). Metadata only, not rebuilt.
+
+## 2026-12-09 — João (joao@mod.audio), MacBook — COZMIC: description typo
+
+- João: "Ambiant" should be "Ambient". TTL description now "Ambient tool with 4 asynchronous delay lines, a crossfeed
+  between the lines and more features" (also the space before the comma). Metadata only, not rebuilt.
+- Same spelling in stuttter (`custom-ttl/zwabo-stuttter/`, README): left as it is, not part of this work.
