@@ -252,3 +252,11 @@ Contributor log for this repo (see `mod-publishing-ops/CLAUDE.md`, "Contributor 
 
 - João: "it can be or later". `doap:license <http://spdx.org/licenses/GPL-3.0-or-later.html>` (was GPL-3.0-only from
   PR #9). Metadata only, not rebuilt; reaches the store at MIRRORZz's next publish.
+
+## 2026-12-09 — João (joao@mod.audio), MacBook — COZMIC: manual online on the COZMICS fork
+
+- GitHub Pages could not be turned on for max-gen-plugins (João has push, not admin). João chose the plugin's fork
+  instead, as for Taj Mahal: `mod-audio/COZMICS`, branch `joao/manuals`, `/docs`. The manual page is a copy of
+  `docs/zwabo-cozmic/1.0/manual.html` here (its source stays in this repository).
+- `custom-ttl/zwabo-cozmic/modgui/manual.html` (the "See documentation" redirect) now points at
+  https://mod-audio.github.io/COZMICS/zwabo-cozmic/1.0/manual.html.
