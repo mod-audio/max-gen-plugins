@@ -148,3 +148,16 @@ Contributor log for this repo (see `mod-publishing-ops/CLAUDE.md`, "Contributor 
 - João: "Ambiant" should be "Ambient". TTL description now "Ambient tool with 4 asynchronous delay lines, a crossfeed
   between the lines and more features" (also the space before the comma). Metadata only, not rebuilt.
 - Same spelling in stuttter (`custom-ttl/zwabo-stuttter/`, README): left as it is, not part of this work.
+## 2026-12-09 — João (joao@mod.audio), MacBook — MIRRORZz: licence GPLv3
+
+- Gianfranco's answer (mod-plugin-ops notes, 2026-12-09): MIRRORZz's gen~ code has the same dual-licence header as
+  the new COZMIC (Cycling '74's licence or GPLv3); we take GPLv3. João asked for the change now; it reaches the store at
+  MIRRORZz's next publish (the builder recipe pins a commit).
+- `doap:license <http://spdx.org/licenses/GPL-3.0-only.html>` (was ISC). The repository's ISC `LICENSE` stays for the
+  wrapper code.
+- Not rebuilt or retested: metadata only.
+
+## 2026-12-09 — João (joao@mod.audio), MacBook — MIRRORZz: GPL-3.0-or-later
+
+- João: "it can be or later". `doap:license <http://spdx.org/licenses/GPL-3.0-or-later.html>` (was GPL-3.0-only from
+  PR #9). Metadata only, not rebuilt; reaches the store at MIRRORZz's next publish.
