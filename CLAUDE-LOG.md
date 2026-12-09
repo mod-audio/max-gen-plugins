@@ -140,3 +140,13 @@ Contributor log for this repo (see `mod-publishing-ops/CLAUDE.md`, "Contributor 
   Random Generators as CV sources → REC and Reverse; Speed on footswitch 1). João: both work. mod-ui accepted the
   footswitch assignment (`hw_map` sent) but never answered the HTTP call; the script now times out after 15 s.
 - Manual: both tips kept, "To check" box and its mention in the draft note removed.
+
+## 2026-12-09 — João (joao@mod.audio), MacBook — COZMIC manual: pedalboard card for the CV tip
+
+- João shared the CV test board on the MOD Pedalboard Feed for the manual ("COZMIC random REC and Reverse",
+  https://pedalboards.moddevices.com/pedalboards/6b1964960f2598767b744ebe). It is the manual's pedalboard, not the
+  marketing one, and does not replace it (João).
+- Manual: thumbnail card under the CV tip (`images/zwabo-cozmic-cv-pedalboard.jpg`, from the Feed's preview image).
+- `manual.md` brought in line with the earlier HTML-only edits (Crossfeed warning, licence row, To check box removed),
+  then the page rebuilt from it with Paulo's builder (`212147e` + patch): the new page differs from the hand-edited one
+  only by line wrapping and the card.
