@@ -125,3 +125,6 @@ Contributor log for this repo (see `mod-publishing-ops/CLAUDE.md`, "Contributor 
 - Rebuilt for Dwarf, Duo X and Duo (all OK). MOD Dwarf (v1.14.0.3373), default board, series: installs, 7 presets,
   sweep, switches, worst case, bypass, add/remove: 0 xruns, DSP 19.3% against 12.0% baseline. mod-ui reports the four
   groups, the documentation file and the discussion URL; the settings panel shows the groups.
+- MOD Duo X (v1.14.0.3373) and MOD Duo (v1.14.0.3364), same build and test, default board, series: both pass, 0 xruns,
+  7 presets, groups and links reported by mod-ui. DSP with COZMIC against baseline: Duo X 11.3% vs 7.0% (about 4%),
+  Duo 23.5% vs 11.7% (about 12%). The Duo X run was repeated after the USB cable was swapped mid-test.
