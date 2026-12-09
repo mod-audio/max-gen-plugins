@@ -66,6 +66,7 @@
         lv2:index 4 ;
         lv2:name "Filter" ;
         lv2:symbol "Filter" ;
+        pg:group <urn:maxgen:zwabo:cozmic#group_tone_mix> ;
         lv2:default 0 ;
         lv2:minimum -100 ;
         lv2:maximum 100 ;
@@ -75,6 +76,7 @@
         lv2:index 5 ;
         lv2:name "Filter_On" ;
         lv2:symbol "Filter_On" ;
+        pg:group <urn:maxgen:zwabo:cozmic#group_tone_mix> ;
         lv2:default 0 ;
         lv2:minimum 0 ;
         lv2:maximum 1 ;
@@ -85,6 +87,7 @@
         lv2:index 6 ;
         lv2:name "REC" ;
         lv2:symbol "REC" ;
+        pg:group <urn:maxgen:zwabo:cozmic#group_record> ;
         lv2:default 0 ;
         lv2:minimum 0 ;
         lv2:maximum 1 ;
@@ -95,6 +98,7 @@
         lv2:index 7 ;
         lv2:name "RandSpdOn" ;
         lv2:symbol "RandSpdOn" ;
+        pg:group <urn:maxgen:zwabo:cozmic#group_speed> ;
         lv2:default 0 ;
         lv2:minimum 0 ;
         lv2:maximum 1 ;
@@ -105,6 +109,7 @@
         lv2:index 8 ;
         lv2:name "RandSpeed" ;
         lv2:symbol "RandSpeed" ;
+        pg:group <urn:maxgen:zwabo:cozmic#group_speed> ;
         lv2:default 0.7 ;
         lv2:minimum 0.01 ;
         lv2:maximum 3 ;
@@ -114,6 +119,7 @@
         lv2:index 9 ;
         lv2:name "crossfeed" ;
         lv2:symbol "crossfeed" ;
+        pg:group <urn:maxgen:zwabo:cozmic#group_delay> ;
         lv2:default 0 ;
         lv2:minimum 0 ;
         lv2:maximum 1 ;
@@ -159,6 +165,7 @@
         lv2:index 14 ;
         lv2:name "double" ;
         lv2:symbol "double" ;
+        pg:group <urn:maxgen:zwabo:cozmic#group_delay> ;
         lv2:default 0 ;
         lv2:minimum 0 ;
         lv2:maximum 1 ;
@@ -168,6 +175,7 @@
         lv2:index 15 ;
         lv2:name "feedback" ;
         lv2:symbol "feedback" ;
+        pg:group <urn:maxgen:zwabo:cozmic#group_delay> ;
         lv2:default 1 ;
         lv2:minimum 0 ;
         lv2:maximum 1 ;
@@ -177,6 +185,7 @@
         lv2:index 16 ;
         lv2:name "mix" ;
         lv2:symbol "mix" ;
+        pg:group <urn:maxgen:zwabo:cozmic#group_tone_mix> ;
         lv2:default 0.5 ;
         lv2:minimum 0 ;
         lv2:maximum 1 ;
@@ -186,6 +195,7 @@
         lv2:index 17 ;
         lv2:name "reset" ;
         lv2:symbol "reset" ;
+        pg:group <urn:maxgen:zwabo:cozmic#group_record> ;
         lv2:default 0 ;
         lv2:minimum 0 ;
         lv2:maximum 1 ;
@@ -196,6 +206,7 @@
         lv2:index 18 ;
         lv2:name "reverse" ;
         lv2:symbol "reverse" ;
+        pg:group <urn:maxgen:zwabo:cozmic#group_delay> ;
         lv2:default 0 ;
         lv2:minimum 0 ;
         lv2:maximum 1 ;
@@ -206,6 +217,7 @@
         lv2:index 19 ;
         lv2:name "speed" ;
         lv2:symbol "speed" ;
+        pg:group <urn:maxgen:zwabo:cozmic#group_speed> ;
         lv2:default 1.0 ;
         lv2:minimum 0.5 ;
         lv2:maximum 2.0 ;
@@ -228,6 +240,7 @@
         lv2:index 20 ;
         lv2:name "time" ;
         lv2:symbol "time" ;
+        pg:group <urn:maxgen:zwabo:cozmic#group_delay> ;
         lv2:default 2500 ;
         lv2:minimum 100 ;
         lv2:maximum 10000 ;
@@ -264,3 +277,28 @@ Ambiant tool with 4 asynchronous delay lines , a crossfeed between the lines and
     a pg:Group , pg:StereoGroup ;
     lv2:name "Stereo" ;
     lv2:symbol "dpf_stereo" .
+
+# Port groups (MOD OS 1.14 settings panel), added 2026-12
+<urn:maxgen:zwabo:cozmic#group_record>
+    a pg:InputGroup ;
+    lv2:symbol "record" ;
+    lv2:name "Record" ;
+    lv2:index 0 .
+
+<urn:maxgen:zwabo:cozmic#group_delay>
+    a pg:InputGroup ;
+    lv2:symbol "delay_lines" ;
+    lv2:name "Delay lines" ;
+    lv2:index 1 .
+
+<urn:maxgen:zwabo:cozmic#group_speed>
+    a pg:InputGroup ;
+    lv2:symbol "speed_group" ;
+    lv2:name "Speed" ;
+    lv2:index 2 .
+
+<urn:maxgen:zwabo:cozmic#group_tone_mix>
+    a pg:InputGroup ;
+    lv2:symbol "tone_mix" ;
+    lv2:name "Tone & Mix" ;
+    lv2:index 3 .

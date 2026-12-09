@@ -111,3 +111,17 @@ Contributor log for this repo (see `mod-publishing-ops/CLAUDE.md`, "Contributor 
   and set the values in the manual's table, control sweep, switches, worst case, bypass, add/remove: 0 xruns. DSP
   19.3% with COZMIC against 11.9% baseline (about 7%, as before). GUI: 7 controls, no broken images.
 - Test build left installed on the Dwarf. Duo X and Duo not tested with this build.
+
+## 2026-12-09 — João (joao@mod.audio), MacBook — COZMIC: port groups, documentation and forum links
+
+- João asked for port groups and all the links before the Duo X / Duo tests.
+- Port groups (`pg:InputGroup`, as for MIRRORZz; the grouping is Claude's proposal): Record (REC, Reset), Delay lines
+  (Time, Feedback, Crossfeed, Double, Reverse), Speed (Speed, RandSpdOn, RandSpeed), Tone & Mix (Filter_On, Filter,
+  Mix). Output meters delay1–4 and urn left without a group.
+- `modgui:discussionURL <https://forum.mod.audio/t/cozmic-asynchronous-delay-lines/10801>` (in `<>`, not quoted).
+- `modgui:documentation <modgui/manual.html>`: a redirect to
+  `https://mod-audio.github.io/max-gen-plugins/zwabo-cozmic/1.0/manual.html`, as for Taj Mahal. That URL does not
+  answer yet: GitHub Pages is not on for max-gen-plugins and the manual is on branch `joao/cozmic-online-manual`.
+- Rebuilt for Dwarf, Duo X and Duo (all OK). MOD Dwarf (v1.14.0.3373), default board, series: installs, 7 presets,
+  sweep, switches, worst case, bypass, add/remove: 0 xruns, DSP 19.3% against 12.0% baseline. mod-ui reports the four
+  groups, the documentation file and the discussion URL; the settings panel shows the groups.

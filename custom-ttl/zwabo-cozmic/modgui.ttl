@@ -8,6 +8,8 @@
         modgui:stylesheet <modgui/stylesheet-cozmic.css> ;
         modgui:screenshot <modgui/screenshot-cozmic.png> ;
         modgui:thumbnail <modgui/thumbnail-cozmic.png> ;
+        modgui:documentation <modgui/manual.html> ;
+        modgui:discussionURL <https://forum.mod.audio/t/cozmic-asynchronous-delay-lines/10801> ;
         modgui:brand "zwabo" ;
         modgui:label "COZMIC" ;
         modgui:model "lata" ;
