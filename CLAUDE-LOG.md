@@ -132,3 +132,11 @@ Contributor log for this repo (see `mod-publishing-ops/CLAUDE.md`, "Contributor 
   (wording Claude's, João asked for stronger wording and a callout). Licence row: GPL-3.0-or-later.
 - Still open: the 7 presets checked by ear; the footswitch and CV tips ("To check" box), board script
   `~/mod-workdir-logs/setup-cozmic-cv.sh` ready, not run yet.
+
+## 2026-12-09 — João (joao@mod.audio), MacBook — COZMIC 1.0: presets by ear, footswitch and CV tips
+
+- João: the 7 presets all good.
+- Footswitch and CV tips tested on the Dwarf with `~/mod-workdir-logs/setup-cozmic-cv.sh` (CV Clock 60 BPM → two
+  Random Generators as CV sources → REC and Reverse; Speed on footswitch 1). João: both work. mod-ui accepted the
+  footswitch assignment (`hw_map` sent) but never answered the HTTP call; the script now times out after 15 s.
+- Manual: both tips kept, "To check" box and its mention in the draft note removed.
