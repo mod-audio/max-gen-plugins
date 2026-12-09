@@ -2,11 +2,7 @@
 
 **Four asynchronous delay lines.** An ambient tool by zwabo.
 
-For COZMIC 1.0 · December 2026 edition · DRAFT
-
-> [!WARNING] Draft for review
-> Written from zwabo's own manual (COZMIC.pdf, sent 5 December 2026), the source code and presets he sent, his answers to
-> João, and the forum thread. **From the code** marks what was read in the source and not yet checked by ear.
+For COZMIC 1.0 · December 2026 edition
 
 ## 1. What COZMIC does
 
@@ -84,9 +80,7 @@ actuator.
 | RandSpeed | 0.01 to 3 (0.7) | How quickly the random speed changes. |
 | Filter_On | on/off (off) | Turns the filter on. |
 
-> [!NOTE] From the code
-> Read in the source code:
->
+> [!NOTE] Good to know
 > * **Time** takes effect about half a second after the knob stops moving. Lines 1 to 4 run at 100%, 88%, 42% and 18% of it.
 > * **Reverse** only acts while REC is off.
 > * The filter acts on what you hear, not on what is kept in the loop.

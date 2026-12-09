@@ -156,3 +156,11 @@ Contributor log for this repo (see `mod-publishing-ops/CLAUDE.md`, "Contributor 
 - João: "built with Max gen~, inspired by the Soma Labs Cosmos" is not necessary and could raise issues. The intro now
   reads "Four asynchronous delay lines. An ambient tool by zwabo." `manual.md` changed, page rebuilt. Soma Labs / Cosmos
   appear nowhere else in the manual or the TTL. The Specifications row "Built with: Max gen~" is unchanged.
+
+## 2026-12-09 — João (joao@mod.audio), MacBook — COZMIC manual: review markers out
+
+- João: keep the Specifications row "Built with: Max gen~"; remove all draft and "From the code" markers.
+- Removed: DRAFT in the edition line (`manual.json`) and the line under the title, the "Draft for review" box. The
+  "From the code" box is now a plain "Good to know" note (its three points were checked in João's sound check). Page
+  rebuilt; a search of the page for draft / to check / from the code / not yet checked finds nothing.
+- `docs/zwabo-cozmic/0.0/manual.html` (the first test draft, `924915c`) still has its markers: left for João to decide.
