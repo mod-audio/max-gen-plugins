@@ -102,3 +102,12 @@ Contributor log for this repo (see `mod-publishing-ops/CLAUDE.md`, "Contributor 
   - `preset007` "FdBk filt 0.31 reverse": his file, but Filter_On set on (his file had it off with Filter −95.7; the PDF
     says "with Filter On").
 - All 7 parse and stay in their port ranges. Not built or tested on a unit yet.
+
+## 2026-12-09 — João (joao@mod.audio), MacBook — COZMIC 1.0 with 7 presets: build and MOD Dwarf test
+
+- Built `d1206f1` for Dwarf, Duo X and Duo (`~/mod-workdir-logs/build-cozmic.sh`): all three OK, 7 presets in the
+  bundle.
+- MOD Dwarf (v1.14.0.3373), default board, wired in series (`test-cozmic.sh`): COZMIC 1.0 installs, all 7 presets load
+  and set the values in the manual's table, control sweep, switches, worst case, bypass, add/remove: 0 xruns. DSP
+  19.3% with COZMIC against 11.9% baseline (about 7%, as before). GUI: 7 controls, no broken images.
+- Test build left installed on the Dwarf. Duo X and Duo not tested with this build.
