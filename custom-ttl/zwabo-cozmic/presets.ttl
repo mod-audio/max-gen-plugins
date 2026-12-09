@@ -1,0 +1,387 @@
+@prefix lv2:   <http://lv2plug.in/ns/lv2core#> .
+@prefix pset:  <http://lv2plug.in/ns/ext/presets#> .
+
+<urn:maxgen:zwabo:cozmic#preset001>
+    lv2:port
+    [
+        lv2:symbol "Filter" ;
+        pset:value 0.0 ;
+    ] ,
+    [
+        lv2:symbol "Filter_On" ;
+        pset:value 0.0 ;
+    ] ,
+    [
+        lv2:symbol "REC" ;
+        pset:value 0.0 ;
+    ] ,
+    [
+        lv2:symbol "RandSpdOn" ;
+        pset:value 0.0 ;
+    ] ,
+    [
+        lv2:symbol "RandSpeed" ;
+        pset:value 0.69999999 ;
+    ] ,
+    [
+        lv2:symbol "crossfeed" ;
+        pset:value 0.0 ;
+    ] ,
+    [
+        lv2:symbol "double" ;
+        pset:value 0.0 ;
+    ] ,
+    [
+        lv2:symbol "feedback" ;
+        pset:value 1.0 ;
+    ] ,
+    [
+        lv2:symbol "mix" ;
+        pset:value 1.0 ;
+    ] ,
+    [
+        lv2:symbol "reset" ;
+        pset:value 0.0 ;
+    ] ,
+    [
+        lv2:symbol "reverse" ;
+        pset:value 0.0 ;
+    ] ,
+    [
+        lv2:symbol "speed" ;
+        pset:value 1.0 ;
+    ] ,
+    [
+        lv2:symbol "time" ;
+        pset:value 2500.0 ;
+    ] .
+
+<urn:maxgen:zwabo:cozmic#preset002>
+    lv2:port
+    [
+        lv2:symbol "Filter" ;
+        pset:value 0.0 ;
+    ] ,
+    [
+        lv2:symbol "Filter_On" ;
+        pset:value 0.0 ;
+    ] ,
+    [
+        lv2:symbol "REC" ;
+        pset:value 0.0 ;
+    ] ,
+    [
+        lv2:symbol "RandSpdOn" ;
+        pset:value 0.0 ;
+    ] ,
+    [
+        lv2:symbol "RandSpeed" ;
+        pset:value 0.69999999 ;
+    ] ,
+    [
+        lv2:symbol "crossfeed" ;
+        pset:value 0.0 ;
+    ] ,
+    [
+        lv2:symbol "double" ;
+        pset:value 1.0 ;
+    ] ,
+    [
+        lv2:symbol "feedback" ;
+        pset:value 1.0 ;
+    ] ,
+    [
+        lv2:symbol "mix" ;
+        pset:value 1.0 ;
+    ] ,
+    [
+        lv2:symbol "reset" ;
+        pset:value 0.0 ;
+    ] ,
+    [
+        lv2:symbol "reverse" ;
+        pset:value 0.0 ;
+    ] ,
+    [
+        lv2:symbol "speed" ;
+        pset:value 1.0 ;
+    ] ,
+    [
+        lv2:symbol "time" ;
+        pset:value 4000.0 ;
+    ] .
+
+<urn:maxgen:zwabo:cozmic#preset003>
+    lv2:port
+    [
+        lv2:symbol "Filter" ;
+        pset:value 0.0 ;
+    ] ,
+    [
+        lv2:symbol "Filter_On" ;
+        pset:value 0.0 ;
+    ] ,
+    [
+        lv2:symbol "REC" ;
+        pset:value 0.0 ;
+    ] ,
+    [
+        lv2:symbol "RandSpdOn" ;
+        pset:value 0.0 ;
+    ] ,
+    [
+        lv2:symbol "RandSpeed" ;
+        pset:value 0.69999999 ;
+    ] ,
+    [
+        lv2:symbol "crossfeed" ;
+        pset:value 0.0483 ;
+    ] ,
+    [
+        lv2:symbol "double" ;
+        pset:value 0.488967 ;
+    ] ,
+    [
+        lv2:symbol "feedback" ;
+        pset:value 0.31486699 ;
+    ] ,
+    [
+        lv2:symbol "mix" ;
+        pset:value 1.0 ;
+    ] ,
+    [
+        lv2:symbol "reset" ;
+        pset:value 0.0 ;
+    ] ,
+    [
+        lv2:symbol "reverse" ;
+        pset:value 1.0 ;
+    ] ,
+    [
+        lv2:symbol "speed" ;
+        pset:value 1.0 ;
+    ] ,
+    [
+        lv2:symbol "time" ;
+        pset:value 5312.57373047 ;
+    ] .
+
+<urn:maxgen:zwabo:cozmic#preset004>
+    lv2:port
+    [
+        lv2:symbol "Filter" ;
+        pset:value 0.0 ;
+    ] ,
+    [
+        lv2:symbol "Filter_On" ;
+        pset:value 0.0 ;
+    ] ,
+    [
+        lv2:symbol "REC" ;
+        pset:value 0.0 ;
+    ] ,
+    [
+        lv2:symbol "RandSpdOn" ;
+        pset:value 1.0 ;
+    ] ,
+    [
+        lv2:symbol "RandSpeed" ;
+        pset:value 0.69999999 ;
+    ] ,
+    [
+        lv2:symbol "crossfeed" ;
+        pset:value 0.0 ;
+    ] ,
+    [
+        lv2:symbol "double" ;
+        pset:value 0.56584799 ;
+    ] ,
+    [
+        lv2:symbol "feedback" ;
+        pset:value 0.493862 ;
+    ] ,
+    [
+        lv2:symbol "mix" ;
+        pset:value 0.5 ;
+    ] ,
+    [
+        lv2:symbol "reset" ;
+        pset:value 0.0 ;
+    ] ,
+    [
+        lv2:symbol "reverse" ;
+        pset:value 1.0 ;
+    ] ,
+    [
+        lv2:symbol "speed" ;
+        pset:value 1.0 ;
+    ] ,
+    [
+        lv2:symbol "time" ;
+        pset:value 4906.36181641 ;
+    ] .
+
+<urn:maxgen:zwabo:cozmic#preset005>
+    lv2:port
+    [
+        lv2:symbol "Filter" ;
+        pset:value 0.0 ;
+    ] ,
+    [
+        lv2:symbol "Filter_On" ;
+        pset:value 0.0 ;
+    ] ,
+    [
+        lv2:symbol "REC" ;
+        pset:value 0.0 ;
+    ] ,
+    [
+        lv2:symbol "RandSpdOn" ;
+        pset:value 0.0 ;
+    ] ,
+    [
+        lv2:symbol "RandSpeed" ;
+        pset:value 0.69999999 ;
+    ] ,
+    [
+        lv2:symbol "crossfeed" ;
+        pset:value 0.0 ;
+    ] ,
+    [
+        lv2:symbol "double" ;
+        pset:value 1.0 ;
+    ] ,
+    [
+        lv2:symbol "feedback" ;
+        pset:value 0.493862 ;
+    ] ,
+    [
+        lv2:symbol "mix" ;
+        pset:value 0.5 ;
+    ] ,
+    [
+        lv2:symbol "reset" ;
+        pset:value 0.0 ;
+    ] ,
+    [
+        lv2:symbol "reverse" ;
+        pset:value 1.0 ;
+    ] ,
+    [
+        lv2:symbol "speed" ;
+        pset:value 1.0 ;
+    ] ,
+    [
+        lv2:symbol "time" ;
+        pset:value 2630.24560547 ;
+    ] .
+
+<urn:maxgen:zwabo:cozmic#preset006>
+    lv2:port
+    [
+        lv2:symbol "Filter" ;
+        pset:value 0.0 ;
+    ] ,
+    [
+        lv2:symbol "Filter_On" ;
+        pset:value 0.0 ;
+    ] ,
+    [
+        lv2:symbol "REC" ;
+        pset:value 0.0 ;
+    ] ,
+    [
+        lv2:symbol "RandSpdOn" ;
+        pset:value 0.0 ;
+    ] ,
+    [
+        lv2:symbol "RandSpeed" ;
+        pset:value 0.69999999 ;
+    ] ,
+    [
+        lv2:symbol "crossfeed" ;
+        pset:value 0.0483 ;
+    ] ,
+    [
+        lv2:symbol "double" ;
+        pset:value 0.488967 ;
+    ] ,
+    [
+        lv2:symbol "feedback" ;
+        pset:value 0.31486699 ;
+    ] ,
+    [
+        lv2:symbol "mix" ;
+        pset:value 1.0 ;
+    ] ,
+    [
+        lv2:symbol "reset" ;
+        pset:value 0.0 ;
+    ] ,
+    [
+        lv2:symbol "reverse" ;
+        pset:value 0.0 ;
+    ] ,
+    [
+        lv2:symbol "speed" ;
+        pset:value 1.0 ;
+    ] ,
+    [
+        lv2:symbol "time" ;
+        pset:value 5312.57373047 ;
+    ] .
+
+<urn:maxgen:zwabo:cozmic#preset007>
+    lv2:port
+    [
+        lv2:symbol "Filter" ;
+        pset:value -95.68325806 ;
+    ] ,
+    [
+        lv2:symbol "Filter_On" ;
+        pset:value 1.0 ;
+    ] ,
+    [
+        lv2:symbol "REC" ;
+        pset:value 0.0 ;
+    ] ,
+    [
+        lv2:symbol "RandSpdOn" ;
+        pset:value 0.0 ;
+    ] ,
+    [
+        lv2:symbol "RandSpeed" ;
+        pset:value 0.69999999 ;
+    ] ,
+    [
+        lv2:symbol "crossfeed" ;
+        pset:value 0.0483 ;
+    ] ,
+    [
+        lv2:symbol "double" ;
+        pset:value 0.488967 ;
+    ] ,
+    [
+        lv2:symbol "feedback" ;
+        pset:value 0.31486699 ;
+    ] ,
+    [
+        lv2:symbol "mix" ;
+        pset:value 1.0 ;
+    ] ,
+    [
+        lv2:symbol "reset" ;
+        pset:value 0.0 ;
+    ] ,
+    [
+        lv2:symbol "reverse" ;
+        pset:value 1.0 ;
+    ] ,
+    [
+        lv2:symbol "speed" ;
+        pset:value 1.0 ;
+    ] ,
+    [
+        lv2:symbol "time" ;
+        pset:value 5312.57373047 ;
+    ] .
