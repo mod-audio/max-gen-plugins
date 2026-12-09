@@ -78,6 +78,97 @@ Contributor log for this repo (see `mod-publishing-ops/CLAUDE.md`, "Contributor 
   (same TTL on every platform).
 - Not merged, not published. After the merge, the builder pin moves again (from `f005a97`).
 
+## 2026-12-02 — João (Claude Code, MacBook): COZMIC online-manual test, local only
+
+- Test of the online-manual system (João and Gianfranco, 2026-12-02: manual in the mod-audio fork, one per plugin
+  version, no copy in the bundle). Local branch `joao/cozmic-online-manual`, not pushed, nothing published.
+- Draft manual: `docs/zwabo-cozmic/manual.md` + `manual.json`, built with Paulo Moura Silva's builder (SrMouraSilva/plugins-lv2
+  `tools/manual/` at 212147e, run unchanged from outside the repo) to `docs/zwabo-cozmic/0.0/manual.html` (194 KB).
+- Sources: zwabo's README (this repo and zwaba/COZMICS), `custom-ttl/zwabo-cozmic/*.ttl`, the two factory presets,
+  forum t/10801. Gaps are marked "To fill" in the manual.
+- Bundle unchanged: no `modgui:documentation`, COZMIC stays beta (`"stable": false`); main store waits for the test.
+
+## 2026-12-02 (later) — João (Claude Code, MacBook): COZMIC manual for zwabo's V.2, Quick Start animation (local)
+
+- zwabo's V.2 (zwaba/COZMICS 585ae92, 2024-10-14) forked: `mod-audio/COZMICS` (fork of zwaba/COZMICS; 585ae92 is on
+  its `main`, compare: identical). The repository holds only a built `COZMIC_dsp.so` (ELF aarch64) and TTLs, **no gen~
+  source**: MOD's build cannot move to V.2 until zwabo provides the gen~ export. Build unchanged (still the pre-V.2 code).
+- V.2 against MOD's build: FadeOut port removed (Reset fades over Time), presets set Mix 1, URI in zwabo's TTL is
+  `urn:maxgen:COZMIC` (ours `urn:maxgen:zwabo:cozmic`), zwabo's licence GPL-3.0 (our TTL says ISC).
+- Manual text updated to V.2 (`docs/zwabo-cozmic/manual.md`); built to `docs/zwabo-cozmic/V.2/manual.html` (folder
+  name until the plugin version is set). The 0.0 manual stays as it was.
+- Quick Start animation `docs/zwabo-cozmic/images/zwabo-cozmic-quickstart.webp` + `.gif` (179 KB / 294 KB), made with
+  Paulo Moura Silva's tools/media + tools/modgui-preview (212147e), run from outside the repo with three local patches:
+  serve `/resources/` from the plugin's modgui, fill `{{#controls}}` from `?controls=`, and turn MOD UI's film-strip
+  knobs with the math of mod-ui's film widget; plus a `prepare` step so the loop starts in the same state it ends.
+
+## 2026-12-03 — João (joao@mod.audio), MacBook — COZMIC manual rewritten from zwabo's PDF (local)
+
+- zwabo sent a newer version than V.2 (random speed, no Disto), with source, presets and COZMIC.pdf. They are on
+  `mod-audio/COZMICS`, branch `joao/random-speed-source` (`007d1e2`).
+- `docs/zwabo-cozmic/manual.md` now describes that version; page built to `docs/zwabo-cozmic/next/` (was `V.2/`; the
+  folder takes the plugin's version number once set). Still a draft, still local.
+- Later: version set to 1.0 (João); the page is now `docs/zwabo-cozmic/1.0/manual.html`.
+
+## 2026-12-09 — João (joao@mod.audio), MacBook — COZMIC manual: video thumbnail, settings screenshot, tips
+
+- The demo video is a thumbnail card now (`images/zwabo-cozmic-demo-video.jpg`, YouTube's thumbnail cropped to 16:9,
+  title "COZMIC demo" from YouTube). João: from now on every video or Pedalboard Feed link in a manual is a thumbnail.
+- "In the settings" has a screenshot of the settings page (`images/zwabo-cozmic-settings.png`), taken on the MOD Dwarf
+  (v1.14.0.3373) from the 1.0 test build.
+- Tips rewritten as plain manual tips (no quotes), from forum thread t/10801 posts #7 (CV on REC and Reverse, a button
+  stepping through Speed) and #8 (Reset). CV and footswitch tips still "To check" on a unit.
+- Page rebuilt: `docs/zwabo-cozmic/1.0/manual.html`.
+- Later: settings screenshot retaken with the port groups (build `a277c3f` on `joao/cozmic-random-speed`), groups named
+  in the text.
+- Later: DSP answer corrected to the 1.0 build measured on 2026-12-09 (Duo X about 4%, Duo about 12%).
+
+## 2026-12-09 — João (joao@mod.audio), MacBook — COZMIC 1.0: João's sound check on the Dwarf; manual
+
+- MOD Dwarf, default board, COZMIC in series (capture → COZMIC → Gain2x2), test build of 12-09. João's sound check:
+  Quick Start, Reset, Feedback, Time, Speed and random speed, Reverse, Filter, bypass (no jump in volume), Mix: all good.
+  Crossfeed with Feedback "can get quickly really loud".
+- Manual: Crossfeed row says so in bold, and a warning callout ("Watch your volume") after the panel controls table
+  (wording Claude's, João asked for stronger wording and a callout). Licence row: GPL-3.0-or-later.
+- Still open: the 7 presets checked by ear; the footswitch and CV tips ("To check" box), board script
+  `~/mod-workdir-logs/setup-cozmic-cv.sh` ready, not run yet.
+
+## 2026-12-09 — João (joao@mod.audio), MacBook — COZMIC 1.0: presets by ear, footswitch and CV tips
+
+- João: the 7 presets all good.
+- Footswitch and CV tips tested on the Dwarf with `~/mod-workdir-logs/setup-cozmic-cv.sh` (CV Clock 60 BPM → two
+  Random Generators as CV sources → REC and Reverse; Speed on footswitch 1). João: both work. mod-ui accepted the
+  footswitch assignment (`hw_map` sent) but never answered the HTTP call; the script now times out after 15 s.
+- Manual: both tips kept, "To check" box and its mention in the draft note removed.
+
+## 2026-12-09 — João (joao@mod.audio), MacBook — COZMIC manual: pedalboard card for the CV tip
+
+- João shared the CV test board on the MOD Pedalboard Feed for the manual ("COZMIC random REC and Reverse",
+  https://pedalboards.moddevices.com/pedalboards/6b1964960f2598767b744ebe). It is the manual's pedalboard, not the
+  marketing one, and does not replace it (João).
+- Manual: thumbnail card under the CV tip (`images/zwabo-cozmic-cv-pedalboard.jpg`, from the Feed's preview image).
+- `manual.md` brought in line with the earlier HTML-only edits (Crossfeed warning, licence row, To check box removed),
+  then the page rebuilt from it with Paulo's builder (`212147e` + patch): the new page differs from the hand-edited one
+  only by line wrapping and the card.
+
+## 2026-12-09 — João (joao@mod.audio), MacBook — COZMIC manual: no Max gen~ / Soma Labs line in the intro
+
+- João: "built with Max gen~, inspired by the Soma Labs Cosmos" is not necessary and could raise issues. The intro now
+  reads "Four asynchronous delay lines. An ambient tool by zwabo." `manual.md` changed, page rebuilt. Soma Labs / Cosmos
+  appear nowhere else in the manual or the TTL. The Specifications row "Built with: Max gen~" is unchanged.
+
+## 2026-12-09 — João (joao@mod.audio), MacBook — COZMIC manual: review markers out
+
+- João: keep the Specifications row "Built with: Max gen~"; remove all draft and "From the code" markers.
+- Removed: DRAFT in the edition line (`manual.json`) and the line under the title, the "Draft for review" box. The
+  "From the code" box is now a plain "Good to know" note (its three points were checked in João's sound check). Page
+  rebuilt; a search of the page for draft / to check / from the code / not yet checked finds nothing.
+- `docs/zwabo-cozmic/0.0/manual.html` (the first test draft, `924915c`) still has its markers: left for João to decide.
+
+## 2026-12-09 — João (joao@mod.audio), MacBook — COZMIC manual: old test draft deleted
+
+- João: delete `docs/zwabo-cozmic/0.0/manual.html` (first test draft, `924915c`, still with draft markers). The 1.0
+  manual replaces it.
 ## 2026-12-03 — João (joao@mod.audio), MacBook — COZMIC: zwabo's new version, built and tested on the Dwarf (local)
 
 - New gen~ source from zwabo (`mod-audio/COZMICS` `007d1e2`): adds RandSpdOn and RandSpeed, removes Disto and FadeOut.
