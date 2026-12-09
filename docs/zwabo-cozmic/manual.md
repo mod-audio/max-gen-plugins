@@ -66,7 +66,8 @@ in the plugin's settings. All of them can be assigned to the device's actuators.
 ### In the settings
 
 The gear icon above the pedal opens the settings page. It shows every control, the seven knobs included, and the preset
-list; each control has a button to assign it to an actuator.
+list, in four groups: Record, Delay lines, Speed, and Tone & Mix. Each control has a button to assign it to an
+actuator.
 
 ![COZMIC's settings in the MOD web interface](images/zwabo-cozmic-settings.png)
 

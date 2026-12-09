@@ -119,3 +119,5 @@ Contributor log for this repo (see `mod-publishing-ops/CLAUDE.md`, "Contributor 
 - Tips rewritten as plain manual tips (no quotes), from forum thread t/10801 posts #7 (CV on REC and Reverse, a button
   stepping through Speed) and #8 (Reset). CV and footswitch tips still "To check" on a unit.
 - Page rebuilt: `docs/zwabo-cozmic/1.0/manual.html`.
+- Later: settings screenshot retaken with the port groups (build `a277c3f` on `joao/cozmic-random-speed`), groups named
+  in the text.
