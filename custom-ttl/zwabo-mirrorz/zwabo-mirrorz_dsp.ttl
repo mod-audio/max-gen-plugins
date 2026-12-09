@@ -190,7 +190,7 @@ Pressing TRIGGER stop the loop (if you keep TRIGGER pressed, it reads audio back
     mod:label "MIRRORZz" ;
 
     doap:name "MIRRORZz" ;
-    doap:license <http://spdx.org/licenses/ISC.html> ;
+    doap:license <http://spdx.org/licenses/GPL-3.0-only.html> ;
 
     doap:maintainer [
         foaf:name "Zwabo" ;

@@ -77,3 +77,12 @@ Contributor log for this repo (see `mod-publishing-ops/CLAUDE.md`, "Contributor 
   DSP ~19–20% on the board, bypass ×4, 0 xruns. Settings panel not checked by eye yet. Duo X and Duo not re-tested
   (same TTL on every platform).
 - Not merged, not published. After the merge, the builder pin moves again (from `f005a97`).
+
+## 2026-12-09 — João (joao@mod.audio), MacBook — MIRRORZz: licence GPLv3
+
+- Gianfranco's answer (mod-plugin-ops notes, 2026-12-09): MIRRORZz's gen~ code has the same dual-licence header as
+  the new COZMIC (Cycling '74's licence or GPLv3); we take GPLv3. João asked for the change now; it reaches the store at
+  MIRRORZz's next publish (the builder recipe pins a commit).
+- `doap:license <http://spdx.org/licenses/GPL-3.0-only.html>` (was ISC). The repository's ISC `LICENSE` stays for the
+  wrapper code.
+- Not rebuilt or retested: metadata only.
