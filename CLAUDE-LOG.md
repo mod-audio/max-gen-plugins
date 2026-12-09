@@ -122,3 +122,13 @@ Contributor log for this repo (see `mod-publishing-ops/CLAUDE.md`, "Contributor 
 - Later: settings screenshot retaken with the port groups (build `a277c3f` on `joao/cozmic-random-speed`), groups named
   in the text.
 - Later: DSP answer corrected to the 1.0 build measured on 2026-12-09 (Duo X about 4%, Duo about 12%).
+
+## 2026-12-09 — João (joao@mod.audio), MacBook — COZMIC 1.0: João's sound check on the Dwarf; manual
+
+- MOD Dwarf, default board, COZMIC in series (capture → COZMIC → Gain2x2), test build of 12-09. João's sound check:
+  Quick Start, Reset, Feedback, Time, Speed and random speed, Reverse, Filter, bypass (no jump in volume), Mix: all good.
+  Crossfeed with Feedback "can get quickly really loud".
+- Manual: Crossfeed row says so in bold, and a warning callout ("Watch your volume") after the panel controls table
+  (wording Claude's, João asked for stronger wording and a callout). Licence row: GPL-3.0-or-later.
+- Still open: the 7 presets checked by ear; the footswitch and CV tips ("To check" box), board script
+  `~/mod-workdir-logs/setup-cozmic-cv.sh` ready, not run yet.
