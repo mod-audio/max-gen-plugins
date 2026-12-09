@@ -109,3 +109,13 @@ Contributor log for this repo (see `mod-publishing-ops/CLAUDE.md`, "Contributor 
 - `docs/zwabo-cozmic/manual.md` now describes that version; page built to `docs/zwabo-cozmic/next/` (was `V.2/`; the
   folder takes the plugin's version number once set). Still a draft, still local.
 - Later: version set to 1.0 (João); the page is now `docs/zwabo-cozmic/1.0/manual.html`.
+
+## 2026-12-09 — João (joao@mod.audio), MacBook — COZMIC manual: video thumbnail, settings screenshot, tips
+
+- The demo video is a thumbnail card now (`images/zwabo-cozmic-demo-video.jpg`, YouTube's thumbnail cropped to 16:9,
+  title "COZMIC demo" from YouTube). João: from now on every video or Pedalboard Feed link in a manual is a thumbnail.
+- "In the settings" has a screenshot of the settings page (`images/zwabo-cozmic-settings.png`), taken on the MOD Dwarf
+  (v1.14.0.3373) from the 1.0 test build.
+- Tips rewritten as plain manual tips (no quotes), from forum thread t/10801 posts #7 (CV on REC and Reverse, a button
+  stepping through Speed) and #8 (Reset). CV and footswitch tips still "To check" on a unit.
+- Page rebuilt: `docs/zwabo-cozmic/1.0/manual.html`.

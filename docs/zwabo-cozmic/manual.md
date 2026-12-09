@@ -22,7 +22,7 @@ forever.
 zwabo made it as an ambient tool: the four delay lines are connected to each other, so what you record keeps changing
 into continuously evolving, meditative soundscapes.
 
-**Watch it:** [zwabo's COZMIC demo](https://youtu.be/x5tp8ZUNfwM) on YouTube.
+[![COZMIC demo — zwabo plays COZMIC on YouTube](images/zwabo-cozmic-demo-video.jpg)](https://youtu.be/x5tp8ZUNfwM)
 
 ## 2. Quick start
 
@@ -48,8 +48,8 @@ into continuously evolving, meditative soundscapes.
 
 ![The COZMIC pedal](../../custom-ttl/zwabo-cozmic/modgui/screenshot.png)
 
-The footswitch on the pedal turns the plugin on and off (bypass). The seven knobs are on the panel; the other controls are in
-the plugin's settings and can be assigned to the device's actuators.
+The footswitch on the pedal turns the plugin on and off (bypass). The seven knobs are on the panel; the other controls are only
+in the plugin's settings. All of them can be assigned to the device's actuators.
 
 ### On the panel
 
@@ -64,6 +64,11 @@ the plugin's settings and can be assigned to the device's actuators.
 | Double | 0 to 1 (0) | The volume of delay lines 3 and 4. |
 
 ### In the settings
+
+The gear icon above the pedal opens the settings page. It shows every control, the seven knobs included, and the preset
+list; each control has a button to assign it to an actuator.
+
+![COZMIC's settings in the MOD web interface](images/zwabo-cozmic-settings.png)
 
 | Control | Range (default) | What it does |
 | ----- | ----- | ----- |
@@ -106,12 +111,16 @@ All of them load with REC off: turn REC on to record.
 
 ## 6. Tips
 
-**Play with Reset.** zwabo, in the forum thread: "sometimes it's nice to play randomly with the RESET parameter."
+**Play with Reset.** Turning Reset on and off at random can produce interesting sounds.
 
-**Randomise it with CV.** In the forum thread, Steve Lawson assigned Reverse and REC to CV sources to randomise them.
+**Randomise REC and Reverse with CV.** Assign REC and Reverse to CV sources and let them switch on
+their own: unexpected, cut-up sounds.
+
+**Step through the speeds with a footswitch.** Assign Speed to a footswitch: each press moves to the next speed (half,
+normal, double) for strange sounds.
 
 > [!WARNING] To check
-> Try the CV tip on a unit with this version before keeping it.
+> Try the CV and footswitch tips on a unit with this version before keeping them.
 
 ## 7. Questions & answers
 
