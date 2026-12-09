@@ -150,3 +150,9 @@ Contributor log for this repo (see `mod-publishing-ops/CLAUDE.md`, "Contributor 
 - `manual.md` brought in line with the earlier HTML-only edits (Crossfeed warning, licence row, To check box removed),
   then the page rebuilt from it with Paulo's builder (`212147e` + patch): the new page differs from the hand-edited one
   only by line wrapping and the card.
+
+## 2026-12-09 — João (joao@mod.audio), MacBook — COZMIC manual: no Max gen~ / Soma Labs line in the intro
+
+- João: "built with Max gen~, inspired by the Soma Labs Cosmos" is not necessary and could raise issues. The intro now
+  reads "Four asynchronous delay lines. An ambient tool by zwabo." `manual.md` changed, page rebuilt. Soma Labs / Cosmos
+  appear nowhere else in the manual or the TTL. The Specifications row "Built with: Max gen~" is unchanged.

@@ -1,6 +1,6 @@
 # COZMIC — User Manual
 
-**Four asynchronous delay lines.** An ambient tool by zwabo, built with Max gen~, inspired by the Soma Labs Cosmos.
+**Four asynchronous delay lines.** An ambient tool by zwabo.
 
 For COZMIC 1.0 · December 2026 edition · DRAFT
 
