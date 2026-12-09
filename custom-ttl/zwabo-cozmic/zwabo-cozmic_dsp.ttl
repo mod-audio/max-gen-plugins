@@ -263,7 +263,7 @@ Ambiant tool with 4 asynchronous delay lines , a crossfeed between the lines and
     mod:label "COZMIC" ;
 
     doap:name "COZMIC" ;
-    doap:license <http://spdx.org/licenses/ISC.html> ;
+    doap:license <http://spdx.org/licenses/GPL-3.0-only.html> ;
 
     doap:maintainer [
         foaf:name "zwabo" ;

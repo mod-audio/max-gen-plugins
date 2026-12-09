@@ -128,3 +128,12 @@ Contributor log for this repo (see `mod-publishing-ops/CLAUDE.md`, "Contributor 
 - MOD Duo X (v1.14.0.3373) and MOD Duo (v1.14.0.3364), same build and test, default board, series: both pass, 0 xruns,
   7 presets, groups and links reported by mod-ui. DSP with COZMIC against baseline: Duo X 11.3% vs 7.0% (about 4%),
   Duo 23.5% vs 11.7% (about 12%). The Duo X run was repeated after the USB cable was swapped mid-test.
+
+## 2026-12-09 — João (joao@mod.audio), MacBook — COZMIC: licence GPLv3
+
+- Gianfranco's answer (mod-plugin-ops notes, 2026-12-09): the code Max generates is offered under Cycling '74's
+  licence or GPLv3; we take GPLv3, so the plugin as a whole is GPLv3. The repository's ISC `LICENSE` stays for the
+  wrapper code. João asked for the change.
+- `doap:license <http://spdx.org/licenses/GPL-3.0-only.html>` (was ISC). "Only", not "or later": the gen~ header says
+  "GPL Version 3" with no "or later" (Claude's reading).
+- Not rebuilt or retested: metadata only.
