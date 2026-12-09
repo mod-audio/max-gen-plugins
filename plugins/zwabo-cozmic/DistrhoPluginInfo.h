@@ -32,4 +32,4 @@
 #define DISTRHO_PLUGIN_VST3_CATEGORIES "Fx|Delay"
 
 #define DISTRHO_PLUGIN_UNIQUE_ID d_cconst('z', 'w', 'c', 'z')
-#define DISTRHO_PLUGIN_VERSION d_version(0, 0, 0)
+#define DISTRHO_PLUGIN_VERSION d_version(0, 1, 0)
