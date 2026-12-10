@@ -153,6 +153,6 @@ About 7% on the MOD Dwarf, 4% on the MOD Duo X and 12% on the MOD Duo, measured 
 | Platforms | MOD Dwarf, MOD Duo X, MOD Duo |
 | Developer | zwabo |
 | Built with | Max gen~ |
-| License | GPL-3.0-or-later |
+| License | GPL-3.0-only |
 | Source | [zwaba/COZMICS](https://github.com/zwaba/COZMICS) (zwabo) · [mod-audio/COZMICS](https://github.com/mod-audio/COZMICS) (MOD's fork) · [mod-audio/max-gen-plugins](https://github.com/mod-audio/max-gen-plugins) (MOD's build) |
 | Forum | [COZMIC asynchronous delay lines](https://forum.mod.audio/t/cozmic-asynchronous-delay-lines/10801) |
