@@ -260,3 +260,11 @@ Contributor log for this repo (see `mod-publishing-ops/CLAUDE.md`, "Contributor 
   `docs/zwabo-cozmic/1.0/manual.html` here (its source stays in this repository).
 - `custom-ttl/zwabo-cozmic/modgui/manual.html` (the "See documentation" redirect) now points at
   https://mod-audio.github.io/COZMICS/zwabo-cozmic/1.0/manual.html.
+
+## 2026-12-10 — João (joao@mod.audio), MacBook — COZMIC, MIRRORZz: GPL-3.0-only; COZMIC 1.0 in the main store
+
+- Gianfranco (notes 2026-12-09): the Cycling '74 gen~ header grants "GPL Version 3" with no "or later". PR #14
+  (`e279c19`): both TTLs `GPL-3.0-only`, licence row of the COZMIC manual (source and 1.0 HTML). Live manual on
+  mod-audio/COZMICS: PR #1 (branch `joao/manuals`). PR to zwabo: zwaba/COZMICS #2 (open).
+- COZMIC 1.0 published to the **main store** from pin `e279c19`: release `6b1ac80361208ae23d606695` (builder #233,
+  publisher #37/#38/#39). MIRRORZz's licence change reaches the store at its next publish.
